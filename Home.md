@@ -8,10 +8,10 @@ So, instead of having complex logic describing complete API endpoint functionali
 - Folder Structure
 - API/Microservices Endpoint
 - Validating payload
-- Context Utilties 
+- Context Utilities 
 
 - [Running in Docker](Running-in-Docker)
 - [Working with Netlify](Working-with-Netlify)
-- API Testing with Hurl
+- [API Testing with Hurl](API-Testing-with-Hurl)
 - [Adding Google Analytics](Adding-Google-Analytics)
 - Adding Amplitude events
