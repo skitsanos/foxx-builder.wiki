@@ -36,3 +36,7 @@ It runs as ArangoDB tasks via `runTask` utility accessible within `module.contex
 You can set `googleAnalyticsId` value in `manifest.json` directly or via web interface if it is accessible.
 
 The minimal required payload for `qa.js` task is the `path` - request path, and the `headers` - request headers that will be used to extract the request IP address and User-Agent.
+
+### Tring out
+
+This feature is available as an example in `feat/google-analytics` branch: https://github.com/skitsanos/foxx-builder/tree/feat/google-analytics
