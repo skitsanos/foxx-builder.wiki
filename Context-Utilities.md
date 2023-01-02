@@ -33,7 +33,7 @@ module.context.use((req, res, next) =>
         }
         catch (e)
         {
-            res.throw(400, e.message);
+            res.throw(403, e.message);
         }
     }
 });
