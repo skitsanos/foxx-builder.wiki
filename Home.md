@@ -25,8 +25,8 @@ So, instead of having complex logic describing complete API endpoint functionali
 
 
 - Getting Started
-- Folder Structure
-- API/Microservices Endpoint
+- [Folder Structure](Folder-Structure))
+- [API Routes/Microservices Endpoint](Routes)
 - Validating payload
 - [Context Utilities](Context-Utilities)
 
