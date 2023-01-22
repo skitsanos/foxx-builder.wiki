@@ -27,11 +27,10 @@ So, instead of having complex logic describing complete API endpoint functionali
 - [Getting Started](Getting-Started)
 - [Folder Structure](Folder-Structure)
 - [API Routes/Microservices Endpoint](Routes)
-- Validating payload
+- [Validating payload](Validating-payload)
 - [Context Utilities](Context-Utilities)
 
 - [Running in Docker](Running-in-Docker)
 - [Working with Netlify](Working-with-Netlify)
 - [API Testing with Hurl](API-Testing-with-Hurl)
 - [Adding Google Analytics](Adding-Google-Analytics)
-- Adding Amplitude events
