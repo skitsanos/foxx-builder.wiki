@@ -18,10 +18,7 @@ Because Foxx services use the V8 JavaScript engine, the engine’s default memor
 
 ## Foxx Builder
 
-Foxx Builder is to help developers create and run ArangoDB Foxx Microservices with minimal effort and at no time by keeping each API endpoint method handler in its dedicated module.
-
-So, instead of having complex logic describing complete API endpoint functionality, we split it into smaller blocks that are easier to maintain and provide a better overview of the whole application.
-
+Foxx Builder is a tool that helps developers quickly and easily create data backends for their web applications. It simplifies the process of creating ArangoDB Foxx services, by providing a clear and intuitive folder structure, automated routing, and context extensions that make it easy to perform common tasks such as database queries, validation and more. Additionally, it makes use of familiar conventions used in popular frontend frameworks like Umijs and Next.js, making it easier for developers to get started and be productive quickly.
 
 
 - [Getting Started](Getting-Started)
@@ -29,7 +26,6 @@ So, instead of having complex logic describing complete API endpoint functionali
 - [API Routes/Microservices Endpoint](Routes)
 - [Validating payload](Validating-payload)
 - [Context Utilities](Context-Utilities)
-
 - [Running in Docker](Running-in-Docker)
 - [Working with Netlify](Working-with-Netlify)
 - [API Testing with Hurl](API-Testing-with-Hurl)
