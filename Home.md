@@ -27,6 +27,7 @@ Foxx Builder is a tool that helps developers quickly and easily create data back
 - [Validating payload](Validating-payload)
 - [Context Utilities](Context-Utilities)
 - [Running in Docker](Running-in-Docker)
+- [GitHub Actions CI/CD](GitHub-Actions-CI-CD)
 - [Working with Netlify](Working-with-Netlify)
 - [API Testing with Hurl](API-Testing-with-Hurl)
 - [Adding Google Analytics](Adding-Google-Analytics)
