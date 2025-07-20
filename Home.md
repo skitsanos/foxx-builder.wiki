@@ -67,13 +67,22 @@ Instead of spending weeks setting up infrastructure, our users typically have a 
 Compare that to traditional approaches where you might spend days just configuring Express.js, setting up database connections, writing middleware, and creating deployment pipelines.
 
 
-- [Getting Started](Getting-Started)
-- [Folder Structure](Folder-Structure)
-- [API Routes/Microservices Endpoint](Routes)
-- [Validating payload](Validating-payload)
-- [Context Utilities](Context-Utilities)
-- [Running in Docker](Running-in-Docker)
-- [GitHub Actions CI/CD](GitHub-Actions-CI-CD)
-- [Working with Netlify](Working-with-Netlify)
-- [API Testing with Hurl](API-Testing-with-Hurl)
-- [Adding Google Analytics](Adding-Google-Analytics)
+## 🚀 Getting Started
+- [Getting Started](Getting-Started) - From zero to production API in 30 minutes
+- [Folder Structure](Folder-Structure) - Organized project structure that scales
+
+## 🛠 Core Development
+- [API Routes](Routes) - File-based routing that just makes sense
+- [Context Utilities](Context-Utilities) - Your API superpowers toolkit
+- [Validating payload](Validating-payload) - Input validation best practices
+- [Taskfile Development Workflow](Taskfile-Development-Workflow) - One-command development
+
+## 🔧 Advanced Topics  
+- [Best Practices for Foxx Microservices](Best-Practices-for-Foxx-Microservices) - Production-ready patterns
+- [Running in Docker](Running-in-Docker) - Local development that actually works
+- [GitHub Actions CI/CD](GitHub-Actions-CI-CD) - Production-ready deployment pipeline
+- [API Testing with Hurl](API-Testing-with-Hurl) - Real HTTP testing without the complexity
+
+## 🌐 Integrations
+- [Working with Netlify](Working-with-Netlify) - Frontend hosting integration
+- [Adding Google Analytics](Adding-Google-Analytics) - Analytics integration
