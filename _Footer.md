@@ -1,1 +1,1 @@
-Copyright © 2016-2022, Skitsanos™
+Copyright © 2016-2025, Skitsanos™
