@@ -306,8 +306,8 @@ const filters = [
 const filterExpression = utils.filter(filters, 'user');
 // Use in AQL: FOR user IN users ${filterExpression} RETURN user
 
-// RxQuery: Simplified query language
-const rxFilter = utils.rxQuery('status:active AND age>18', 'user');
+// Advanced query building with custom conditions
+const customQuery = utils.filterBuilder(filters, 'user');
 ```
 
 ## 🏗️ Real-World Example: Complete User System
